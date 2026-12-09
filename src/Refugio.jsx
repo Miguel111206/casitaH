@@ -82,10 +82,6 @@ export default function Refugio() {
       <nav className="pestanas">{Object.keys(MODOS).map((m) => <button key={m} className={m === modo ? 'on' : ''} onClick={() => setModo(m)}>{m}</button>)}</nav>
       <Actual />
       <Audios carpeta="refugio" texto="Escucha su voz" />
-      <details className="ayuda"><summary>Necesito ayuda ya</summary>
-        <p>Si sientes que no puedes con esto o estás en peligro, no te quedes sola: busca a alguien que esté cerca y llama.</p>
-        <a className="boton" href="tel:123">Llamar al 123</a>
-      </details>
     </>
   )
 }
